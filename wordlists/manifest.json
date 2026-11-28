@@ -98,16 +98,16 @@
       "words": 126426
     },
     "nl": {
-      "added": 110,
+      "added": 111,
       "attribution": "OpenTaal word list, via jensanjo/wordfeud-wordlists",
       "file": "wordlists/nl/words.txt.gz",
       "license": "Revised BSD and/or CC BY 3.0 (OpenTaal)",
       "removed": 13,
-      "sha256": "9b33b474ebe85d750c2608e95f055effe830c58bc716c0ac9fbc9c8f7b68e9db",
-      "size": 1018514,
+      "sha256": "b6c26569b4bfeeba7815c2f6e29716c939a02b41453fde9c97966b74be670162",
+      "size": 1018515,
       "source_words": 340672,
-      "version": 78,
-      "words": 340769
+      "version": 79,
+      "words": 340770
     },
     "nn": {
       "added": 12,
