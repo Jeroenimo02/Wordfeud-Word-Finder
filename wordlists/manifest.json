@@ -30,12 +30,12 @@
       "attribution": "ENABLE2K via dolph/dictionary; Wordnik open word list; lorenbrichter/Words en.txt (Letterpress)",
       "file": "wordlists/en-intl/words.txt.gz",
       "license": "Public domain (ENABLE), MIT (Wordnik, Copyright (c) 2020 Wordnik), CC0 1.0 (Letterpress, as published)",
-      "removed": 14,
-      "sha256": "f3906326647fa31d51d3071ee8661b06a6fcfd24347765fe5b49210734b98691",
-      "size": 713699,
+      "removed": 15,
+      "sha256": "e97bc50b14471f185403192123e6892aa87a2dbeb38d50f30c2f6dd25ae6b784",
+      "size": 713697,
       "source_words": 275412,
-      "version": 16,
-      "words": 275398
+      "version": 17,
+      "words": 275397
     },
     "en-us": {
       "added": 0,
