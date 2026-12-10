@@ -14,16 +14,16 @@
       "words": 341891
     },
     "de": {
-      "added": 8,
+      "added": 9,
       "attribution": "enz/german-wordlist",
       "file": "wordlists/de/words.txt.gz",
       "license": "CC0 1.0",
       "removed": 9,
-      "sha256": "e9d05191708e92d3048c0726e33b996adc551a80297417b6a05ac8578be60863",
-      "size": 1445437,
+      "sha256": "614ceb5865a4c412c8bd3732bd43be8c1ca929a603d96b466450754e95d6f027",
+      "size": 1445439,
       "source_words": 590890,
-      "version": 17,
-      "words": 590889
+      "version": 18,
+      "words": 590890
     },
     "en-intl": {
       "added": 0,
