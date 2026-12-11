@@ -16,3 +16,7 @@ JA
 DATAL
 GI
 EA
+UG
+GUS
+AUA
+OU
