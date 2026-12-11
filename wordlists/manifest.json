@@ -18,12 +18,12 @@
       "attribution": "enz/german-wordlist",
       "file": "wordlists/de/words.txt.gz",
       "license": "CC0 1.0",
-      "removed": 9,
-      "sha256": "aa04a33962ad9002ef4ed284e09b4cf1ef4c6b3968d58a0bedab3ccb7d7f5e96",
-      "size": 1445440,
+      "removed": 10,
+      "sha256": "e5d4f5e94b56c899b36eb09921ec43c254d2f7889312378c4f31fcbaedfd9641",
+      "size": 1445439,
       "source_words": 590890,
-      "version": 19,
-      "words": 590891
+      "version": 20,
+      "words": 590890
     },
     "en-intl": {
       "added": 0,
