@@ -42,12 +42,12 @@
       "attribution": "ENABLE2K word list via dolph/dictionary; Wordnik open word list (wordnik/wordlist)",
       "file": "wordlists/en-us/words.txt.gz",
       "license": "Public domain (ENABLE) and MIT (Wordnik, Copyright (c) 2020 Wordnik)",
-      "removed": 20,
-      "sha256": "c961edcaf7a771dcb5fea5dc917d98c98180b9aeb9a01fc68f3114c368c9f463",
-      "size": 502682,
+      "removed": 21,
+      "sha256": "1a5eb5bcb81706656512f170c4a64d8feebc419639a0a4af7689471b611caf55",
+      "size": 502679,
       "source_words": 194220,
-      "version": 20,
-      "words": 194200
+      "version": 21,
+      "words": 194199
     },
     "es": {
       "added": 0,
