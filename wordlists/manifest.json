@@ -102,12 +102,12 @@
       "attribution": "OpenTaal word list, via jensanjo/wordfeud-wordlists",
       "file": "wordlists/nl/words.txt.gz",
       "license": "Revised BSD and/or CC BY 3.0 (OpenTaal)",
-      "removed": 26,
-      "sha256": "0dd6de915b9698d2c2d4aabd5bb49bf9a2ed6f782c02eeec9f33ec2c9222e69c",
-      "size": 1018669,
+      "removed": 27,
+      "sha256": "33a4629522966d50e2df901e57c87f492102ec80275bf4958752bf66ad701d60",
+      "size": 1018666,
       "source_words": 340672,
-      "version": 166,
-      "words": 340845
+      "version": 167,
+      "words": 340844
     },
     "nn": {
       "added": 12,
